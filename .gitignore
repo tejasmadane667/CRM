@@ -1,0 +1,26 @@
+# Environment files
+.env
+Backend/.env
+Frontend/.env
+
+# Node modules
+node_modules/
+Backend/node_modules/
+Frontend/node_modules/
+
+# Build folders
+dist/
+Frontend/dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code / IDE
+.vscode/
+.idea/
